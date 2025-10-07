@@ -1,0 +1,6 @@
+br\com\fiap\chat\config\RabbitMQConfig.class
+br\com\fiap\chat\chat\ChatController.class
+br\com\fiap\chat\chat\ChatMessageSender.class
+br\com\fiap\chat\config\WebSocketConfig.class
+br\com\fiap\chat\chat\ChatMessageReceiver.class
+br\com\fiap\chat\ChatApplication.class
